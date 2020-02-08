@@ -8,7 +8,7 @@ All keymaps must have the following structure: `[EVENT TYPE] [KEY] [CONDITION] [
 List of supported event types: `ANY, PRESS, RELEASE, PRESSURE,`  
 List of supported conditions: `IS/=, ABOVE/>, BELOW/<`  
 List of supported actions: `PRESS, HOLD, RELEASE, TOGGLE`  
-The key must be specified using a numeric value. You can find out the key id by enabling event logging in MIDI2KB and pressing the key.  
+The key must be specified using a numeric value. You can find out a key's id by enabling event logging in MIDI2KB and pressing the key.  
 The trigger will usually be a numeric value. It is possible to ignore such value by writing the word 'ANY' instead of a number.  
 You can add comments to the file by surrounding them with square brackets.
 
