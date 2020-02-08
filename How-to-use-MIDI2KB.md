@@ -12,3 +12,5 @@ Here's a list of all supported commands:
 * clear: deselect the current config file and clear all keymaps
 * change device: select a new input device
 * log events: toggle event logging
+
+This list can also be accessed by typing `help`
