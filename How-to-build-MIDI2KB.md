@@ -1,6 +1,8 @@
 ## Linux
 
 Before building, make sure that the following dependencies are installed:
+* xdo
+* xdotool
 * rtmidi
 * antlr4
 * antlr4-runtime
