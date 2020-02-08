@@ -1,7 +1,6 @@
 ## Welcome to the MIDI2KB wiki!
 
 ### Build instructions:
-_[link to build instructions]_
-
+[How to build MIDI2KB](https://github.com/MaximumOverflow/MIDI2KB/wiki/How-to-build-MIDI2KB)
 ### Configuration instructions:
-_[link to configuration instructions]_
+[How to configure MIDI2KB](https://github.com/MaximumOverflow/MIDI2KB/wiki/How-to-configure-MIDI2KB)
