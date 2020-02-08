@@ -1,7 +1,7 @@
 Using MIDI2KB only requires a few steps:
 * You can launch MIDI2KB by navigating to its folder and typing `./MIDI2KB`  
 * Once opened, the program will ask you to select a MIDI input device.  
-You will be able to change input device later, if you wish to do so.  
+You will be able to change input device later, if you so wish.  
 * Depending on whether or not you specified a config file when launching MIDI2KB, you may need to load one by typing the following command: `load [PATH TO CONFIG FILE]`  
 
 Here's a list of all supported commands:
