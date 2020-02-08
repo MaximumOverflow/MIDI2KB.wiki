@@ -14,3 +14,9 @@ Here's a list of all supported commands:
 * log events: toggle event logging
 
 This list can also be accessed by typing `help`
+
+MIDI2KB also supports a few launch arguments:
+* -h: list supported launch arguments
+* -l [FILE]: load config file
+* -d [DEVICE ID]: select input device
+* -debug: enable event logging
