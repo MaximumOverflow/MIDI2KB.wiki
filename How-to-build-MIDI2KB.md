@@ -1,5 +1,4 @@
 ## Linux
-
 Before building, make sure that the following dependencies are installed:
 * xdo
 * xdotool
@@ -14,3 +13,7 @@ Then follow the following steps to build the application:
 4. Generate the required CMake files using `cmake . -B Build/`
 5. Open the 'Build' folder using `cd Build`
 6. Build the project using `make`
+
+## Windows
+Unfortunately, the application currently can't be built on Windows using the latest antlr binaries.
+It can, however, be built by regenerating the various parsers and lexers via an earlier version on antlr using the provided grammar files and by replacing the antlr-runtime headers in the libs/common/ folder.
