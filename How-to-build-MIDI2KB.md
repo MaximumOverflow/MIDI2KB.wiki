@@ -23,4 +23,4 @@ Then follow the following steps to build the application:
 
 ## Windows
 Unfortunately, the application currently can't be built on Windows using the latest antlr binaries.
-It can, however, be built by re-generating the various parsers and lexers via an earlier version on antlr using the provided grammar files, replacing the antlr-runtime headers in the libs/common/ folder, and the associated lib files in the libs/win/ folder.
+It can, however, be built by re-generating the various parsers and lexers using an earlier version of antlr and the provided grammar files, replacing the antlr-runtime headers in the libs/common/ folder and the associated lib files in the libs/win/ folder.
